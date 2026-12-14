@@ -1,3 +1,6 @@
+<a href="https://github.com/sponsors/stefanrenne"><img src="https://img.shields.io/badge/Sponsor-GitHub-ea4aaa?logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
+<a href="https://paypal.me/srenne1"><img src="https://img.shields.io/badge/Donate-PayPal-00457C?logo=paypal&logoColor=white" alt="Donate with PayPal"></a>
+
 # Tasks
 
 Tasks is a Homey to-do list app that creates and manages your tasks automatically. Manage the list from your Homey Flows, the app settings page, and a dashboard widget.
